@@ -7,20 +7,27 @@ import "./style.scss";
 const Slider = () => {
   const { data } = useData();
   const [index, setIndex] = useState(0);
+
   const byDateDesc = data?.focus
     ? [...data.focus].sort(
         (evtA, evtB) => new Date(evtB.date) - new Date(evtA.date)
       )
     : [];
-  const nextCard = () => {
+
+  const nextCard = () =>
     setTimeout(
-      () => setIndex(index < byDateDesc.length ? index + 1 : 0),
+      () =>
+        setIndex((currentIndex) =>
+          currentIndex < byDateDesc.length - 1 ? currentIndex + 1 : 0
+        ),
       5000
     );
-  };
+
   useEffect(() => {
-    nextCard();
-  });
+    const timer = nextCard();
+    return () => clearTimeout(timer);
+  }, [index, byDateDesc.length]);
+
   return (
     <div className="SlideCardList">
       {byDateDesc?.map((event, idx) => (

@@ -1,0 +1,20 @@
+@import "src/colors.scss";
+
+.SelectTitle {
+  color: white;
+}
+
+.Pagination {
+  a {
+    padding: 4px 8px;
+  }
+  a.active {
+    font-weight: bold;
+    background-color: darken($primary, 15%);
+    border-radius: 4px;
+  }
+
+  a:hover {
+    opacity: 0.8;
+  }
+}

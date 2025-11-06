@@ -5,7 +5,7 @@ import { useData } from "../../contexts/DataContext";
 import Modal from "../Modal";
 import ModalEvent from "../ModalEvent";
 
-import "./style.css";
+import "./style.scss";
 
 const PER_PAGE = 9;
 
@@ -66,8 +66,13 @@ const EventList = () => {
           </div>
           <div className="Pagination">
             {[...Array(pageNumber || 0)].map((_, n) => (
-              // eslint-disable-next-line react/no-array-index-key
-              <a key={n} href="#events" onClick={() => setCurrentPage(n + 1)}>
+              <a
+                // eslint-disable-next-line react/no-array-index-key
+                key={n}
+                href="#events"
+                onClick={() => setCurrentPage(n + 1)}
+                className={currentPage === n + 1 ? "active" : ""}
+              >
                 {n + 1}
               </a>
             ))}

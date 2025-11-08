@@ -25,7 +25,7 @@ Le design a été validé, mais le site comportait encore quelques bugs après l
 
 ## Statut
 
-Finalisé pour la soutenance
+Finalisé et validée en soutenance le 31/10/2025
 
 ## Pre-requis
 
@@ -46,4 +46,4 @@ Finalisé pour la soutenance
 
 ## Auteur
 
-Jonathan-Huber
+Jonathan Huber

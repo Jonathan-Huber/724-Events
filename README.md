@@ -25,7 +25,7 @@ Le design a été validé, mais le site comportait encore quelques bugs après l
 
 ## Statut
 
-Finalisé et validée en soutenance le 31/10/2025
+Finalisé et validé en soutenance le 07/11/2025
 
 ## Pre-requis
 
